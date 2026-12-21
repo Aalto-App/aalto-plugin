@@ -31,7 +31,7 @@ The plugin contains instructions and a server address only. It runs no code on y
 
 ## Requirements
 
-- An Aalto account on the Pro plan. See https://aalto.app/pricing.
+- An Aalto account. Read only on Free, read and change on Pro and Studio. See https://aalto.app/pricing.
 - A workspace admin turns AI access on in Aalto under Settings → MCP and chooses **Read only** or **Read and change**.
 
 ## What it sends and where
